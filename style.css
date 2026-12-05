@@ -1,0 +1,232 @@
+/* Reset & Square Corners */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    border-radius: 0;
+}
+
+/* YouTube Music Dark Background with Warm Glow */
+body {
+    background-color: #030303;
+    background-image:
+        radial-gradient(circle at 22% 28%, rgba(118, 52, 30, 0.34) 0%, rgba(56, 24, 18, 0.16) 36%, rgba(3, 3, 3, 0.96) 72%),
+        linear-gradient(180deg, #0D0B0B 0%, #030303 55%, #000000 100%);
+    background-attachment: fixed;
+    color: #FFFFFF;
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+}
+
+/* Top Header — Aligned with Body & Footer */
+.site-header {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.5rem 2rem 1rem;
+    text-align: left;
+}
+
+.brand-title {
+    font-family: Verdana, Geneva, sans-serif;
+    font-size: 3.25rem;
+    font-weight: 700;
+    color: #B84DFF;
+    letter-spacing: 1px;
+    line-height: 1.1;
+}
+
+.est-line {
+    color: #FFFFFF;
+    margin-top: 0.35rem;
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+.site-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    row-gap: 0.6rem;
+}
+
+.site-nav a {
+    color: #FFFFFF;
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.site-nav a.active {
+    color: #B84DFF;
+}
+
+.site-nav a:hover {
+    color: #FF00FF;
+}
+
+/* Main Layout: Left Text/Table, Right Image/Video/Audio */
+.page-layout {
+    max-width: 1280px;
+    margin: 1.5rem auto 2.5rem;
+    padding: 0 2rem;
+    display: flex;
+    align-items: flex-start;
+    gap: 2.5rem;
+}
+
+.left-content {
+    flex: 1.45;
+    text-align: left;
+}
+
+.right-media {
+    flex: 1;
+    text-align: left;
+}
+
+h2 {
+    color: #FFFFFF;
+    font-size: 1.7rem;
+    margin-top: 0.25rem;
+    margin-bottom: 0.75rem;
+}
+
+h3 {
+    color: #FFFFFF;
+    font-size: 1.25rem;
+    margin-top: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.right-media h3:first-child {
+    margin-top: 0.25rem;
+}
+
+p {
+    color: #FFFFFF;
+    margin-bottom: 0.9rem;
+}
+
+.plain-list {
+    margin-left: 1.25rem;
+    margin-bottom: 1rem;
+    color: #FFFFFF;
+}
+
+.plain-list li {
+    margin-bottom: 0.35rem;
+    color: #FFFFFF;
+}
+
+a {
+    color: #FFFFFF;
+}
+
+a:hover {
+    color: #FF00FF;
+}
+
+code {
+    color: #FFFFFF;
+    font-family: Consolas, Monaco, monospace;
+}
+
+/* Right-Side Image, YouTube Frame & Audio */
+.media-img {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 0.5rem;
+}
+
+.media-note {
+    font-size: 0.95rem;
+    margin-bottom: 0.6rem;
+}
+
+.video-frame {
+    position: relative;
+    width: 100%;
+    padding-bottom: 56.25%;
+    margin-bottom: 0.75rem;
+}
+
+.video-frame iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+.media-audio {
+    display: block;
+    width: 100%;
+    margin-top: 0.4rem;
+}
+
+/* Streaming Table with Fuchsia Borders */
+.table-wrap {
+    width: 100%;
+    overflow-x: auto;
+    margin: 1rem 0 1.25rem;
+}
+
+.stream-table {
+    width: 100%;
+    border-collapse: collapse;
+    border: 2px solid #FF00FF;
+    color: #FFFFFF;
+}
+
+.stream-table th,
+.stream-table td {
+    border: 2px solid #FF00FF;
+    padding: 0.75rem 0.9rem;
+    text-align: left;
+    color: #FFFFFF;
+}
+
+.stream-table th {
+    background-color: #161616;
+    font-weight: 700;
+}
+
+/* Footer — Aligned with Header & Body */
+.site-footer {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 1.25rem 2rem 2rem;
+    text-align: left;
+    color: #FFFFFF;
+}
+
+/* Responsive Design for Smaller Screens */
+@media (max-width: 900px) {
+    .brand-title {
+        font-size: 2.25rem;
+    }
+
+    .page-layout {
+        flex-direction: column;
+    }
+
+    .left-content,
+    .right-media {
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .site-header,
+    .page-layout,
+    .site-footer {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .brand-title {
+        font-size: 1.85rem;
+    }
+}
